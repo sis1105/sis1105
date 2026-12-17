@@ -1,11 +1,10 @@
+# 🎗️Protfolio
 <div align="center">
-  <img src="./assets/sis.gif" width="600" alt="Project Demo">
+  <img src="./assets/sis.gif" width="1000" alt="Project Demo">
 </div>
 
-
-# 💫 About Me:
+# 🗣️About Me:
 I am snehasis maji, Bachelor of Computer Science student 2027.<br>Web & Android Development.<br>Detail-oriented Web & Android development intern skilled in web & Android development and project management. Proficient in HTML, CSS, Javascript, PHP, MySQL, python, XML, Kotlin and Firebase & Firestore with a emphasis on a basic problem analysis and source code review.<br>
-
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/snehasish.maji.54) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sis_1105) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/snehasis-maji) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@itz_sis_1105) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:snehasismaji15@gmail.com) 
