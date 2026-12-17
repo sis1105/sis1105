@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="./assets/sis.gif" width="600" alt="Project Demo">
+</div>
+
+
 # 💫 About Me:
 I am snehasis maji, Bachelor of Computer Science student 2027.<br>Web & Android Development.<br>Detail-oriented Web & Android development intern skilled in web & Android development and project management. Proficient in HTML, CSS, Javascript, PHP, MySQL, python, XML, Kotlin and Firebase & Firestore with a emphasis on a basic problem analysis and source code review.<br>
 
